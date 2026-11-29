@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VideoHub - Plataforma de Videos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- BARRA SUPERIOR -->
+    <header class="topbar">
+
+        <div class="logo-area">
+            <button class="menu-button" id="menuButton">☰</button>
+            <h2 class="logo">▶ VideoHub</h2>
+        </div>
+
+        <div class="search-area">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Buscar videos..."
+            >
+            <button id="searchButton">🔍</button>
+        </div>
+
+        <div class="header-actions">
+            <button id="themeButton" title="Cambiar tema">🌙</button>
+            <button title="Crear contenido">＋</button>
+            <button title="Notificaciones">🔔</button>
+            <div class="profile">U</div>
+        </div>
+
+    </header>
+
+    <!-- MENÚ LATERAL -->
+    <aside class="sidebar" id="sidebar">
+
+        <nav>
+            <button class="nav-item active" data-category="todos">
+                🏠 Inicio
+            </button>
+
+            <button class="nav-item" data-category="musica">
+                🎵 Música
+            </button>
+
+            <button class="nav-item" data-category="videojuegos">
+                🎮 Videojuegos
+            </button>
+
+            <button class="nav-item" data-category="deportes">
+                ⚽ Deportes
+            </button>
+
+            <button class="nav-item" data-category="tecnologia">
+                💻 Tecnología
+            </button>
+
+            <button class="nav-item" data-category="educacion">
+                📚 Educación
+            </button>
+
+            <hr>
+
+            <button class="nav-item">📺 Suscripciones</button>
+            <button class="nav-item">🕒 Historial</button>
+            <button class="nav-item">👍 Videos favoritos</button>
+            <button class="nav-item">⚙ Configuración</button>
+        </nav>
+
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main-content" id="mainContent">
+
+        <div class="categories">
+            <button class="category active" data-category="todos">
+                Todos
+            </button>
+
+            <button class="category" data-category="musica">
+                Música
+            </button>
+
+            <button class="category" data-category="videojuegos">
+                Videojuegos
+            </button>
+
+            <button class="category" data-category="deportes">
+                Deportes
+            </button>
+
+            <button class="category" data-category="tecnologia">
+                Tecnología
+            </button>
+
+            <button class="category" data-category="educacion">
+                Educación
+            </button>
+        </div>
+
+        <h2 class="section-title">Videos recomendados</h2>
+
+        <!-- CUADRÍCULA DE VIDEOS -->
+        <section class="video-grid" id="videoGrid">
+
+            <article class="video-card" data-category="musica">
+                <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=700"
+                     alt="Concierto musical">
+
+                <div class="video-info">
+                    <div class="channel-icon">M</div>
+                    <div>
+                        <h3>Las mejores canciones del momento</h3>
+                        <p>Música Mundial</p>
+                        <p>120 mil visualizaciones · hace 2 días</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="video-card" data-category="videojuegos">
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=700"
+                     alt="Videojuegos">
+
+                <div class="video-info">
+                    <div class="channel-icon">G</div>
+                    <div>
+                        <h3>Los mejores videojuegos de este año</h3>
+                        <p>Gaming Pro</p>
+                        <p>85 mil visualizaciones · hace 1 día</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="video-card" data-category="tecnologia">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=700"
+                     alt="Tecnología">
+
+                <div class="video-info">
+                    <div class="channel-icon">T</div>
+                    <div>
+                        <h3>El futuro de la tecnología</h3>
+                        <p>Tecnología Digital</p>
+                        <p>45 mil visualizaciones · hace 3 días</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="video-card" data-category="deportes">
+                <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=700"
+                     alt="Deportes">
+
+                <div class="video-info">
+                    <div class="channel-icon">D</div>
+                    <div>
+                        <h3>Los momentos más emocionantes del deporte</h3>
+                        <p>Deportes TV</p>
+                        <p>210 mil visualizaciones · hace 5 horas</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="video-card" data-category="educacion">
+                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=700"
+                     alt="Educación">
+
+                <div class="video-info">
+                    <div class="channel-icon">E</div>
+                    <div>
+                        <h3>Aprende algo nuevo todos los días</h3>
+                        <p>Aprende Fácil</p>
+                        <p>30 mil visualizaciones · hace 4 días</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="video-card" data-category="musica">
+                <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=700"
+                     alt="Festival musical">
+
+                <div class="video-info">
+                    <div class="channel-icon">M</div>
+                    <div>
+                        <h3>Un festival musical inolvidable</h3>
+                        <p>Mundo Musical</p>
+                        <p>65 mil visualizaciones · hace 6 días</p>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+        <p id="emptyMessage" class="empty-message" hidden>
+            No se encontraron videos.
+        </p>
+
+    </main>
+
+    <!-- FUNCIONES DE LA INTERFAZ -->
+    <script>
+        const searchInput = document.getElementById("searchInput");
+        const searchButton = document.getElementById("searchButton");
+        const themeButton = document.getElementById("themeButton");
+        const menuButton = document.getElementById("menuButton");
+        const sidebar = document.getElementById("sidebar");
+        const mainContent = document.getElementById("mainContent");
+
+        const videoCards = document.querySelectorAll(".video-card");
+        const categoryButtons = document.querySelectorAll(
+            ".category, .nav-item[data-category]"
+        );
+
+        const emptyMessage = document.getElementById("emptyMessage");
+
+        let selectedCategory = "todos";
+
+        // BUSCADOR
+        function filterVideos() {
+            const searchText = searchInput.value.toLowerCase().trim();
+            let visibleVideos = 0;
+
+            videoCards.forEach(card => {
+                const title = card.querySelector("h3")
+                    .textContent.toLowerCase();
+
+                const channel = card.querySelector(".video-info")
+                    .textContent.toLowerCase();
+
+                const category = card.dataset.category;
+
+                const matchesSearch =
+                    title.includes(searchText) ||
+                    channel.includes(searchText);
+
+                const matchesCategory =
+                    selectedCategory === "todos" ||
+                    category === selectedCategory;
+
+                const show = matchesSearch && matchesCategory;
+
+                card.style.display = show ? "" : "none";
+
+                if (show) visibleVideos++;
+            });
+
+            emptyMessage.hidden = visibleVideos !== 0;
+        }
+
+        searchInput.addEventListener("input", filterVideos);
+        searchButton.addEventListener("click", filterVideos);
+
+        // CATEGORÍAS
+        categoryButtons.forEach(button => {
+            button.addEventListener("click", () => {
+                selectedCategory = button.dataset.category;
+
+                document.querySelectorAll(
+                    ".category, .nav-item[data-category]"
+                ).forEach(item => {
+                    item.classList.toggle(
+                        "active",
+                        item.dataset.category === selectedCategory
+                    );
+                });
+
+                filterVideos();
+            });
+        });
+
+        // MODO OSCURO Y CLARO
+        themeButton.addEventListener("click", () => {
+            document.body.classList.toggle("light-mode");
+
+            const isLight = document.body.classList.contains("light-mode");
+
+            themeButton.textContent = isLight ? "☀️" : "🌙";
+        });
+
+        // ABRIR Y CERRAR MENÚ
+        menuButton.addEventListener("click", () => {
+            sidebar.classList.toggle("closed");
+            mainContent.classList.toggle("expanded");
+        });
+    </script>
+
+</body>
+</html>
